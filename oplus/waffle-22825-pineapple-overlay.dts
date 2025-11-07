@@ -64,6 +64,13 @@
     compatible = "oplus, sim_detect";
     Hw,sim_det = "modem_det";
   };
+  esim-auto-switch {
+    compatible = "oplus,esim-auto-switch";
+    sim2-detect-gpios = <&pm8550vs_c_gpios 5 GPIO_ACTIVE_LOW>;
+    esim-control-gpios = <&pm8550_gpios 11 GPIO_ACTIVE_HIGH>;
+    interrupt-parent = <&pm8550vs_c_gpios>;
+    interrupts = <5 IRQ_TYPE_EDGE_BOTH>;
+  };
   //#endif /*OPLUS_FEATURE_ESIM*/
 
   oplus,blk-mq {
