@@ -34,7 +34,7 @@
 			qcom,gpu-pwrlevel@0 {
 				reg = <0>;
 				qcom,gpu-freq = <903000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_TURBO>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L2>;/*turbo*/
 
 				qcom,bus-freq = <9>;
 				qcom,bus-min = <9>;
@@ -47,7 +47,7 @@
 			qcom,gpu-pwrlevel@1 {
 				reg = <1>;
 				qcom,gpu-freq = <834000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L1>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L0>;
 
 				qcom,bus-freq = <8>;
 				qcom,bus-min = <7>;
@@ -138,13 +138,13 @@
 			qcom,gpu-pwrlevel@8 {
 				reg = <8>;
 				qcom,gpu-freq = <422000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS_P1>;
 
 				qcom,bus-freq = <5>;
 				qcom,bus-min = <1>;
 				qcom,bus-max = <5>;
 
-				qcom,acd-level = <ACD_LEVEL_LOW_SVS>;
+				qcom,acd-level = <ACD_LEVEL_LOW_SVS_L1>;
 			};
 
 			/* Low_SVS_D0 */
@@ -226,20 +226,20 @@
 			qcom,gpu-pwrlevel@2 {
 				reg = <2>;
 				qcom,gpu-freq = <903000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_TURBO>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L2>;
 
 				qcom,bus-freq = <8>;
 				qcom,bus-min = <7>;
 				qcom,bus-max = <9>;
 
-				qcom,acd-level = <ACD_LEVEL_TURBO>;
+				qcom,acd-level = <ACD_LEVEL_NOM_L1>;
 			};
 
 			/* Nom_L1 */
 			qcom,gpu-pwrlevel@3 {
 				reg = <3>;
 				qcom,gpu-freq = <834000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L1>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L0>;
 
 				qcom,bus-freq = <8>;
 				qcom,bus-min = <7>;
@@ -330,13 +330,13 @@
 			qcom,gpu-pwrlevel@10 {
 				reg = <10>;
 				qcom,gpu-freq = <422000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS_P1>;
 
 				qcom,bus-freq = <5>;
 				qcom,bus-min = <1>;
 				qcom,bus-max = <5>;
 
-				qcom,acd-level = <ACD_LEVEL_LOW_SVS>;
+				qcom,acd-level = <ACD_LEVEL_LOW_SVS_L1>;
 			};
 
 			/* Low_SVS_D0 */
@@ -517,20 +517,20 @@
 			qcom,gpu-pwrlevel@0 {
 				reg = <0>;
 				qcom,gpu-freq = <903000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_TURBO>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L2>;
 
 				qcom,bus-freq = <9>;
 				qcom,bus-min = <9>;
 				qcom,bus-max = <9>;
 
-				qcom,acd-level = <ACD_LEVEL_TURBO>;
+				qcom,acd-level = <ACD_LEVEL_NOM_L1>;
 			};
 
 			/* Nom_L1 */
 			qcom,gpu-pwrlevel@1 {
 				reg = <1>;
 				qcom,gpu-freq = <834000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L1>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_NOM_L0>;
 
 				qcom,bus-freq = <8>;
 				qcom,bus-min = <7>;
@@ -621,13 +621,13 @@
 			qcom,gpu-pwrlevel@8 {
 				reg = <8>;
 				qcom,gpu-freq = <422000000>;
-				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS>;
+				qcom,level = <RPMH_REGULATOR_LEVEL_LOW_SVS_P1>;
 
 				qcom,bus-freq = <5>;
 				qcom,bus-min = <1>;
 				qcom,bus-max = <5>;
 
-				qcom,acd-level = <ACD_LEVEL_LOW_SVS>;
+				qcom,acd-level = <ACD_LEVEL_LOW_SVS_L1>;
 			};
 
 			/* Low_SVS_D0 */
