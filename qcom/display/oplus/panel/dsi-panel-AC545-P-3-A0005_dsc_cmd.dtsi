@@ -1026,6 +1026,7 @@
 	oplus,color_loading_status;
 	oplus,color_nature_profession_status;
 	oplus,mdss-dsi-panel-type = <0>;
+	oplus,mdss-dsi-dma-schedule-line = <4 4 4>;
 
 	/* OPLUS FEATURES CONFIG */
 	oplus,dp-enabled;
