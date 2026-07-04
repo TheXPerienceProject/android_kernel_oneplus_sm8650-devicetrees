@@ -4,6 +4,7 @@
 		qcom,mdss-dsi-panel-type = "dsi_cmd_mode";
 		oplus,mdss-dsi-vendor-name = "A0006";
 		oplus,mdss-dsi-manufacture = "P_1";
+		oplus,mdss-dsi-dma-schedule-line = <4 4 4>;
 		qcom,mdss-dsi-virtual-channel-id = <0>;
 		qcom,mdss-dsi-stream = <0>;
 		qcom,mdss-dsi-bpp = <24>;
